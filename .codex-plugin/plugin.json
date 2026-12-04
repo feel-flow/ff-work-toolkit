@@ -1,0 +1,6 @@
+{
+  "name": "ff-work-toolkit",
+  "version": "0.1.2",
+  "description": "市民開発の初期設定、日常作業、作業記録を支援するスキル集。仕様文書検索 MCP（spec-docs）を同梱。",
+  "mcpServers": "./.mcp.codex.json"
+}

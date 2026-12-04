@@ -30,6 +30,8 @@ codex plugin add ff-work-toolkit@ff-work-toolkit
 
 導入・更新後はホストの案内に従い、新しいセッションで始めてください。登録名を変更している場合はそのmarketplace名を使います。
 
+Codex CLIで文書検索を使うときは、対象プロジェクトのルートで `SPEC_DOCS_PROJECT_ROOT="$PWD" codex` を実行してください。
+
 「仕事をAIと進める準備をしたい」と依頼すると、[asdd-init](skills/asdd-init/SKILL.md)で目的・完成条件・保存方法を相談します。その後は [asdd-work](skills/asdd-work/SKILL.md)で依頼・再開・状況確認を扱います。コマンド名を覚える必要はありません。開発者向け版も入れている場合は「ff-work-toolkitで」と指定し、AIは実際に読み込んだプラグインの処理だけを使います。
 
 Node.jsが必要です。GitHubに経過を残す場合は、アカウント・認証済みGitHub CLI・記録先の設定が必要です。成果物の履歴保存や既存ファイルの差分処理にはGitを使います。初回設定は伴走者と行えます。GitHub未接続でもローカルで成果物を作れますが、外部への記録保存は行いません。
