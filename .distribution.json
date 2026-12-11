@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "plugin": "ff-work-toolkit",
-  "version": "0.1.2",
-  "sourceCommit": "ff357408e2ce8fd9f8baf6806256eedf9b2e43a7",
-  "sharedRuntimeVersion": "2.8.1",
+  "version": "0.2.0",
+  "sourceCommit": "8102b1ff6c3ea7e81594f299cd977d10db036f4d",
+  "sharedRuntimeVersion": "3.2.1",
   "configSchemaVersion": 1,
   "license": "Apache-2.0",
   "files": {
     ".claude-plugin/marketplace.json": "e14c50c0729bad17bbf71ce3c0658e96568b9727ed4e24c213c35b04d8e5f755",
-    ".claude-plugin/plugin.json": "32e0487590eac51ed7aabae4633e3981d6d18e852773fb5bd49b2e6d52bc03b5",
-    ".codex-plugin/plugin.json": "fc60041040e8fcd66e96f14de8042b1ebf0a85e0555d8ede91ca40a92c54b7e0",
+    ".claude-plugin/plugin.json": "af80370c2724c77e545d68b5333c846fd4c979a583a300a022031b9a564511e7",
+    ".codex-plugin/plugin.json": "9c9d02122651be0ef9098dfafe981346e3ab017ecc48deec48f78eae20fbd8a5",
     ".mcp.codex.json": "20f4f170ca53267dd123cd8d44a16e784faf9557b530eed47982184e8fb30944",
     ".mcp.json": "366b47bbc99e085d01e285ac94eff019440e4e42b39cf0c5d2cfbc644fb2eb39",
     "docs/configuration.md": "f24ca33a717df56e740af209a1fb2466686392e3735957d50ced008a026e992a",
     "LICENSE": "f3ea7ac89bd824d39509a2b10a5515cb9e2a39c4bb7aaa5cc76e4d149d55f7b6",
     "mcp/dist/index.js": "526c49368d4c6307e456b70d72d35c4ada011789ba25c9605bd427e46ed39a01",
-    "README.md": "88c7072891ff3ba11c4f7f0d8e5f3ad5b95f76a6c4a87ea1c40ba0b4cb1d02bd",
+    "README.md": "817c3f0cd2a131fef651cc8f5afe06f1d98902e74f5256ae4772f409c77f85df",
     "scripts/asdd/cli.mjs": "586ac966ef93a4c0f428aa32898c4929e7430491492f3e5afb5597b3f334a198",
     "scripts/asdd/config.mjs": "b005d9fa6154ddb0730982a9f86ad6ca8ce92eb1f254827a03a156c6ea3e63ac",
-    "scripts/asdd/generate.mjs": "d43388f16ef7617771b3134fa10fb92416e3cae6553322c1cf0dde9e75db7ddd",
+    "scripts/asdd/generate.mjs": "29f3f08b51a9750a3ed4e16dd0b937c88c22d6ee298a549baf9310902fe33b8b",
     "scripts/asdd/work.mjs": "34d50291f26284117f69159492083a08548a44cdead89fb72254764aef4c6586",
     "scripts/work.mjs": "b75cbc77ce07b0bc70ef571e37e04b78e3f044586c1493fd0c6104657aebdb0d",
-    "skills/asdd-init/SKILL.md": "94ee8732f09299d162fd72f35d6806108425558b8af758fb35f0d6f2e00a9b96",
-    "skills/asdd-work/SKILL.md": "9083e7358a3877cffe86027166082ea0ffcbada4feffba005f3c9fb1900498a5"
+    "skills/asdd-init/SKILL.md": "31a2ee0b7c16a1afdd2c349ceeed2f065afcce41e06ca614d3672452a80e1e6b",
+    "skills/asdd-work/SKILL.md": "ee1960fdcfd73cf966fc500d2f1bbc654bad46bd12c2facb65a1ed90f93d93f8"
   }
 }
